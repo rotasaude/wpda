@@ -37,3 +37,14 @@ vite.config.js
 # Playwright
 /test-results/
 /playwright-report/
+
+# artefatos de agente/IA — não versionar
+.superpowers/
+.claude/
+.claude-artifacts/
+.cycle/
+.agents/
+.test-runs/
+.specstory/
+CLAUDE.md
+AGENTS.md
